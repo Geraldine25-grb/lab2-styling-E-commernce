@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Checkout</title>
+</head>
+<body>
+
+<header>
+    <h1>Checkout</h1>
+</header>
+
+<main>
+
+    <section>
+        <h2>Shipping Information</h2>
+        <form>
+            <fieldset>
+                <legend>Shipping Address</legend>
+
+                <label>
+                    Full Name:
+                    <input type="text" name="fullname" required>
+                </label>
+                <br>
+
+                <label>
+                    Country Adress:
+                    <input type="text" name="country adress" required>
+                </label>
+                <br>
+
+                <label>
+                    Street Address:
+                    <input type="text" name="street" required>
+                </label>
+                <br>
+
+                <label>
+                    Zip Code:
+                    <input type="text" name="zipcode" required>
+                </label>
+            </fieldset>
+        </form>
+    </section>
+
+    <section>
+        <h2>Payment Details</h2>
+        <form>
+            <label>
+                <input type="radio" name="payment" value="credit" required>
+                Credit Card
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="paypal">
+                PayPal
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="cod">
+                Cash On Delivery
+            </label>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <aside>
+        <h2>Order Summary</h2>
+        <p>Items: Php 99.99</p>
+        <p>Shipping: Php 10.00</p>
+        <p>Total: Php 109.99</p>
+    </aside>
+
+</main>
+
+</body>
+</html>

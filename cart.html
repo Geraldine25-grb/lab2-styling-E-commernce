@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Shopping Cart</title>
+</head>
+<body>
+
+<header>
+    <h1>Your Shopping Cart</h1>
+</header>
+
+<main>
+    <section aria-labelledby="cart-items">
+        <h2 id="cart-items">Cart Items</h2>
+        <ul>
+            <li>
+                <img src="p1.jpg" alt="Wireless Headphones">
+                <h3>Wireless Headphones</h3>
+                <p>Php 599.99</p>
+                <label>
+                    Quantity:
+                    <input type="number" min="1" value="1">
+                </label>
+            </li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="subtotal">
+        <h2 id="subtotal">Order Summary</h2>
+        <p>Subtotal: Php 599.99</p>
+    </section>
+
+    <a href="checkout.html" role="button">Proceed to Checkout</a>
+
+    <section>
+        <p>Your cart is currently empty.</p>
+    </section>
+
+</main>
+
+</body>
+</html>
